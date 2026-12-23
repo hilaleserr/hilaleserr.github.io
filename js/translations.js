@@ -25,8 +25,8 @@ const translations = {
       "ctaResume": "CV İndir (PDF)",
       "ctaProjects": "Projeleri İncele",
       "ctaContact": "İletişime Geç",
-      "ctaResumeTr": "Türkçe CV İndir (PDF)",
-      "ctaResumeEn": "English Resume (PDF)"
+      "ctaResumeTr": "Türkçe CV (PDF)",
+      "ctaResumeEn": "English CV (PDF)"
     },
     "interactiveCard": {
       "statusBadge": "Proje notları",
@@ -273,8 +273,8 @@ const translations = {
       "ctaResume": "Download CV (Turkish PDF)",
       "ctaProjects": "Explore Projects",
       "ctaContact": "Get in Touch",
-      "ctaResumeTr": "Download Turkish CV",
-      "ctaResumeEn": "Download English Resume"
+      "ctaResumeTr": "Turkish CV (PDF)",
+      "ctaResumeEn": "English CV (PDF)"
     },
     "interactiveCard": {
       "statusBadge": "Project notes",
