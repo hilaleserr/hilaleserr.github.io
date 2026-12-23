@@ -479,8 +479,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
             </h3>
 
-            ${item.url ? `<a href="${item.url}" target="_blank" rel="noopener noreferrer"
-              style="text-decoration:underline;font-size:0.875rem">${data.projects.live} ↗</a>` : ""}
+            <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;justify-content:flex-end;">
+              ${item.url ? `<a href="${item.url}" target="_blank" rel="noopener noreferrer"
+                style="text-decoration:underline;font-size:0.875rem;white-space:nowrap">${data.projects.live} ↗</a>` : ""}
+              ${item.apiUrl ? `<a href="${item.apiUrl}" target="_blank" rel="noopener noreferrer"
+                style="text-decoration:underline;font-size:0.8rem;color:var(--text-muted);white-space:nowrap">${data.projects.apiCheck} ↗</a>` : ""}
+            </div>
           </div>
 
           <p class="project-description">

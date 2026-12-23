@@ -35,9 +35,9 @@ const translations = {
       "tabBackend": "Backend & Güvenlik",
       "tabMobileAI": "Mobil & Yapay Zekâ",
       "frontendTitle": "Creator Nexus",
-      "frontendDesc": "Bir kullanıcının proje keşfetme, başvurma ve ekibe katılma adımlarını planlayıp test ettim.",
-      "backendTitle": "Üyelik ve erişim",
-      "backendDesc": "Creator Nexus’ta oturum açma, ekip üyeliği ve görev takibi için farklı kullanıcı rollerini denedim.",
+      "frontendDesc": "Proje keşfi, başvuru yönetimi, ekip kurma ve ortak çalışma alanı akışlarını planlayıp test ettim.",
+      "backendTitle": "Üyelik ve NoSQL veri katmanı",
+      "backendDesc": "Creator Nexus’ta MongoDB Atlas (NoSQL) veri modeli, JWT/OAuth (Google & GitHub), Resend e-posta doğrulama ve Socket.IO iletişim akışlarını test ettim.",
       "mobileAITitle": "Ses ve görüntü analizi",
       "mobileAIDesc": "SmartCry’da ses analizi sonuçlarının telefonda gösterilmesine katkı sağladım. Atık tespit projesinde kamera ve fotoğraf girişlerini test ettim."
     },
@@ -52,12 +52,14 @@ const translations = {
       "card1": {
         "badge": "Web",
         "title": "Creator Nexus",
-        "desc": "Proje başvurularını, ekip içi mesajlaşmayı ve görev takibini test ettim. GitHub ve Render üzerinden yayına aldım.",
+        "desc": "NoSQL (MongoDB Atlas & Mongoose) veri modeliyle proje başvuruları, görev takibi ve Socket.IO gerçek zamanlı ekip mesajlaşmasını test ettim; Render üzerinden yayına aldım.",
         "tags": [
-          "Angular",
+          "Angular 22",
           "TypeScript",
           "Node.js",
+          "Express 5",
           "MongoDB Atlas",
+          "Mongoose",
           "Socket.IO",
           "Render"
         ]
@@ -177,18 +179,25 @@ const translations = {
           "id": "creator-nexus",
           "category": "web",
           "title": "Creator Nexus",
-          "desc": "Bir proje sahibi nasıl ekip kurar? Bu sorudan yola çıkarak profil, başvuru ve ekip çalışma alanlarını planladım. Yapay zekâ araçlarının ürettiği kodlarla platformu oluşturdum. Oturum açma, mesajlaşma ve görev akışlarını test edip siteyi Render üzerinden yayımladım.",
+          "desc": "Fikirleri, yetenekleri ve proje ekiplerini bir araya getiren full-stack iş birliği platformu. SQL yerine belge tabanlı NoSQL (MongoDB Atlas & Mongoose 9) veri modeli kullandım. Yapay zekâ araçlarıyla geliştirme sürecini yürütüp; e-posta/parola, Google ve GitHub OAuth girişi, JWT ve HttpOnly cookie oturum yenileme, Resend e-posta doğrulama, Helmet/CORS/Rate Limit güvenliği, proje keşfi, başvuru, görev takibi ve Socket.IO gerçek zamanlı mesajlaşma akışlarını test edip Render üzerinde yayımladım.",
           "stack": [
-            "Angular",
+            "Angular 22",
             "TypeScript",
+            "RxJS",
+            "SCSS",
             "Node.js",
-            "Express.js",
+            "Express 5",
             "MongoDB Atlas",
+            "Mongoose 9",
             "Socket.IO",
+            "JWT",
+            "bcrypt",
             "OAuth",
-            "Resend"
+            "Resend",
+            "Render"
           ],
-          "url": "https://creatornexus.com.tr/"
+          "url": "https://creatornexus.com.tr/",
+          "apiUrl": "https://api.creatornexus.com.tr/health/ready"
         },
         {
           "id": "smartcry",
@@ -218,7 +227,8 @@ const translations = {
           ]
         }
       ],
-      "live": "Canlı projeyi aç"
+      "live": "Canlı projeyi aç",
+      "apiCheck": "API durumu"
     },
     "contact": {
       "title": "İletişim",
@@ -236,12 +246,12 @@ const translations = {
       "sub": "Mersin Üniversitesi CTIS"
     },
     "arch": [
-      "Proje listeleri",
-      "Başvuru formu",
+      "Proje keşfi",
+      "Başvuru ve görevler",
       "Mobil görünüm",
-      "Başvurular",
-      "Oturum açma",
-      "Proje verileri",
+      "REST API",
+      "Oturum ve güvenlik",
+      "NoSQL veri modeli",
       "SmartCry ekranları",
       "Atık tespiti",
       "Ses analizi"
@@ -283,9 +293,9 @@ const translations = {
       "tabBackend": "Backend & Security",
       "tabMobileAI": "Mobile & Applied AI",
       "frontendTitle": "Creator Nexus",
-      "frontendDesc": "I planned and tested how users discover projects, apply and join a team.",
-      "backendTitle": "Accounts and access",
-      "backendDesc": "I tested sign-in, team membership and task tracking with different user roles in Creator Nexus.",
+      "frontendDesc": "I planned and tested project discovery, applications, team building and shared workspace flows.",
+      "backendTitle": "Accounts and NoSQL data layer",
+      "backendDesc": "In Creator Nexus, I tested MongoDB Atlas (NoSQL) data modeling, JWT/OAuth (Google & GitHub), Resend email verification and Socket.IO communication flows.",
       "mobileAITitle": "Audio and image analysis",
       "mobileAIDesc": "I helped display audio analysis results on mobile in SmartCry. I tested camera and photo inputs in the waste detection project."
     },
@@ -300,12 +310,14 @@ const translations = {
       "card1": {
         "badge": "Web",
         "title": "Creator Nexus",
-        "desc": "I tested applications, team messaging and task tracking, then deployed the platform using GitHub and Render.",
+        "desc": "Using a NoSQL (MongoDB Atlas & Mongoose) data model, I tested project applications, task tracking and real-time Socket.IO messaging, then deployed on Render.",
         "tags": [
-          "Angular",
+          "Angular 22",
           "TypeScript",
           "Node.js",
+          "Express 5",
           "MongoDB Atlas",
+          "Mongoose",
           "Socket.IO",
           "Render"
         ]
@@ -425,18 +437,25 @@ const translations = {
           "id": "creator-nexus",
           "category": "web",
           "title": "Creator Nexus",
-          "desc": "How does a project owner build a team? I planned profiles, applications and shared workspaces around that question. I used AI-generated code to assemble the platform, tested sign-in, messaging and task flows, and deployed it on Render.",
+          "desc": "A full-stack collaboration platform connecting project ideas, talent and teams. Built on a document-based NoSQL data model (MongoDB Atlas & Mongoose 9) instead of SQL. Using AI-assisted development tools, I tested and launched email/password, Google and GitHub OAuth sign-in, JWT and HttpOnly cookie session refresh, Resend email verification, Helmet/CORS/rate-limiting security, project discovery, applications, task tracking and real-time Socket.IO messaging on Render.",
           "stack": [
-            "Angular",
+            "Angular 22",
             "TypeScript",
+            "RxJS",
+            "SCSS",
             "Node.js",
-            "Express.js",
+            "Express 5",
             "MongoDB Atlas",
+            "Mongoose 9",
             "Socket.IO",
+            "JWT",
+            "bcrypt",
             "OAuth",
-            "Resend"
+            "Resend",
+            "Render"
           ],
-          "url": "https://creatornexus.com.tr/"
+          "url": "https://creatornexus.com.tr/",
+          "apiUrl": "https://api.creatornexus.com.tr/health/ready"
         },
         {
           "id": "smartcry",
@@ -466,7 +485,8 @@ const translations = {
           ]
         }
       ],
-      "live": "Visit live project"
+      "live": "Visit live project",
+      "apiCheck": "API health"
     },
     "contact": {
       "title": "Contact",
@@ -484,12 +504,12 @@ const translations = {
       "sub": "Mersin University CTIS"
     },
     "arch": [
-      "Project listings",
-      "Application form",
+      "Project discovery",
+      "Applications & tasks",
       "Mobile layout",
-      "Applications",
-      "Sign-in",
-      "Project data",
+      "REST API",
+      "Auth & security",
+      "NoSQL data model",
       "SmartCry screens",
       "Waste detection",
       "Audio analysis"
